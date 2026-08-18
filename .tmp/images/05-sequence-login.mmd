@@ -1,0 +1,12 @@
+sequenceDiagram
+    actor Admin
+    participant LoginPage as "Halaman Login"
+    participant AuthAPI as "Auth API"
+    participant Database as "Database"
+    Admin->>LoginPage: Input username & password
+    LoginPage->>AuthAPI: POST /api/login
+    AuthAPI->>Database: Cari user
+    Database-->>AuthAPI: Data user
+    AuthAPI->>AuthAPI: Verifikasi password & Generate JWT
+    AuthAPI-->>LoginPage: Token JWT
+    LoginPage-->>Admin: Redirect ke Dashboard

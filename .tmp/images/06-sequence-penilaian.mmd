@@ -1,0 +1,20 @@
+sequenceDiagram
+    actor Admin
+    participant FormPenilaian as "Halaman Penilaian"
+    participant AssessmentAPI as "Assessment API"
+    participant Database as "Database"
+    Admin->>FormPenilaian: Pilih divisi
+    FormPenilaian->>AssessmentAPI: GET /api/employees?divisi_id
+    AssessmentAPI->>Database: Query karyawan
+    Database-->>AssessmentAPI: Daftar karyawan
+    AssessmentAPI-->>FormPenilaian: Data karyawan
+    Admin->>FormPenilaian: Input realisasi per kriteria
+    FormPenilaian->>FormPenilaian: Hitung skor sementara
+    Admin->>FormPenilaian: Simpan penilaian
+    FormPenilaian->>AssessmentAPI: POST /api/assessments
+    AssessmentAPI->>Database: Insert penilaian
+    AssessmentAPI->>AssessmentAPI: Hitung total skor & grade
+    AssessmentAPI->>Database: Simpan hasil
+    Database-->>AssessmentAPI: Konfirmasi
+    AssessmentAPI-->>FormPenilaian: Sukses
+    FormPenilaian-->>Admin: Notifikasi berhasil

@@ -1,0 +1,235 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Fira+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Default: Dark Theme (Solid & Serious) */
+  --bg-dark: #101010;
+  --bg-card: #171717;
+  --bg-card-hover: #202020;
+  --border-glass: #2A2A2A;
+  
+  --primary: #D4AF37; /* Gold CTA */
+  --primary-glow: transparent;
+  --secondary: #E5E5E5; 
+  
+  --text-main: #FFFFFF;
+  --text-muted: #A3A3A3;
+  
+  --success: #10b981;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+
+  --input-bg: #101010;
+  --table-head-bg: #1A1A1A;
+  --sidebar-bg: #171717;
+  
+  --badge-bg-primary: rgba(212, 175, 55, 0.1);
+  --badge-bg-success: rgba(16, 185, 129, 0.1);
+  --badge-bg-danger: rgba(239, 68, 68, 0.1);
+  --badge-bg-warning: rgba(245, 158, 11, 0.1);
+
+  font-family: 'Fira Sans', system-ui, sans-serif;
+  color-scheme: dark;
+}
+
+body.light-theme {
+  /* Light Theme Override (Solid Minimalist) */
+  --bg-dark: #F9FAFB; 
+  --bg-card: #FFFFFF; 
+  --bg-card-hover: #F3F4F6;
+  --border-glass: #E5E7EB; 
+  
+  --primary: #171717; /* Stark Black for primary actions in light mode */
+  --primary-glow: transparent;
+  --secondary: #404040; 
+  
+  --text-main: #111827; 
+  --text-muted: #6B7280; 
+  
+  --input-bg: #FFFFFF;
+  --table-head-bg: #F9FAFB;
+  --sidebar-bg: #FFFFFF; 
+  
+  --badge-bg-primary: rgba(23, 23, 23, 0.1);
+
+  color-scheme: light;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Base Panel (Replaces glass-panel) */
+.glass-panel {
+  background: var(--bg-card);
+  border: 1px solid var(--border-glass);
+  border-radius: 4px; /* Sharp, administrative feel */
+  box-shadow: none; /* Flat design */
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+/* Buttons */
+.btn {
+  background: var(--bg-card);
+  border: 1px solid var(--border-glass);
+  color: var(--text-main);
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  font-family: 'Fira Sans', inherit;
+  transition: all 0.2s ease;
+}
+.btn:hover {
+  background: var(--bg-card-hover);
+}
+.btn-primary {
+  background: var(--primary);
+  border: 1px solid var(--primary);
+  color: var(--bg-dark); /* Contrast with primary */
+  font-weight: 600;
+  box-shadow: none;
+}
+.btn-primary:hover {
+  opacity: 0.9;
+}
+.btn-danger {
+  background: var(--danger);
+  border: 1px solid var(--danger);
+  color: #ffffff;
+}
+.btn-danger:hover {
+  background: #b91c1c;
+}
+
+/* Forms */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--text-main);
+    font-weight: 500;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+.form-control {
+    width: 100%;
+    padding: 0.75rem 0.5rem;
+    background: var(--input-bg);
+    border: 1px solid var(--border-glass);
+    border-radius: 4px;
+    color: var(--text-main);
+    font-family: 'Fira Sans', sans-serif;
+    transition: all 0.2s ease;
+}
+.form-control:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+.form-control option {
+    background: var(--bg-card);
+    color: var(--text-main);
+}
+
+/* Tables */
+.table-container {
+    overflow-x: auto;
+    border-radius: 4px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-family: 'Fira Code', monospace; /* Monospace for precise data reading */
+    font-size: 0.9rem;
+}
+thead {
+    background: var(--table-head-bg);
+    border-bottom: 2px solid var(--border-glass);
+}
+th {
+    font-weight: 600;
+    font-family: 'Fira Sans', sans-serif;
+    color: var(--text-main);
+    padding: 0.75rem 1rem;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+}
+td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--border-glass);
+    color: var(--text-main);
+}
+tbody tr {
+    transition: background-color 0.2s ease;
+}
+tbody tr:hover {
+    background-color: var(--bg-card-hover);
+}
+
+/* Layout Grid */
+.app-layout {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+.sidebar {
+    width: 280px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    padding: 2rem 1.5rem;
+    border-right: 1px solid var(--border-glass);
+    background: var(--sidebar-bg);
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+.main-content {
+    flex: 1;
+    height: 100vh;
+    padding: 2.5rem;
+    overflow-y: auto;
+}
+@media (max-width: 768px) {
+    .app-layout {
+        flex-direction: column;
+        height: auto;
+        overflow: visible;
+    }
+    .sidebar {
+        width: 100%;
+        height: auto;
+        border-right: none;
+        border-bottom: 1px solid var(--border-glass);
+        padding: 1.5rem;
+    }
+    .main-content {
+        padding: 1.5rem;
+        height: auto;
+    }
+}
+
+/* Utils */
+.text-gradient {
+    /* Removed gradient, kept class name for structure but styled as solid */
+    color: var(--text-main);
+}
+.heading {
+    margin-bottom: 1.5rem;
+    font-size: 1.75rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}

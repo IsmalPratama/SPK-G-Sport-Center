@@ -1,0 +1,18 @@
+sequenceDiagram
+    actor Admin
+    participant HasilPage as "Halaman Hasil"
+    participant ResultAPI as "Result API"
+    participant Database as "Database"
+    Admin->>HasilPage: Buka halaman hasil
+    HasilPage->>ResultAPI: GET /api/results
+    ResultAPI->>Database: Ambil seluruh hasil
+    Database-->>ResultAPI: Data skor & grade
+    ResultAPI-->>HasilPage: Data lengkap
+    HasilPage->>HasilPage: Render tabel & grafik
+    HasilPage-->>Admin: Tampilkan hasil klasifikasi
+    Admin->>HasilPage: Filter berdasarkan divisi
+    HasilPage->>ResultAPI: GET /api/results?divisi_id
+    ResultAPI->>Database: Filter data
+    Database-->>ResultAPI: Data terfilter
+    ResultAPI-->>HasilPage: Data divisi
+    HasilPage-->>Admin: Tampilkan filter

@@ -1,0 +1,36 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Hasil Klasifikasi</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI',sans-serif; }
+body { background:#e8ecf1; padding:20px; }
+.tag { background:#ff6b6b33; color:#c0392b; font-size:11px; padding:4px 10px; border-radius:4px; font-weight:600; display:inline-block; margin-bottom:12px; }
+.header { display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; }
+.header h1 { font-size:22px; color:#1a1a2e; }
+select { padding:8px 12px; border:1px solid #ddd; border-radius:8px; font-size:13px; }
+table { width:100%; background:#fff; border-radius:12px; border-collapse:collapse; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,.06); }
+th { background:#f5f6fa; padding:10px 12px; text-align:left; font-size:12px; color:#555; }
+td { padding:8px 12px; border-top:1px solid #eee; font-size:13px; }
+.grade { display:inline-block; width:24px;height:24px;line-height:24px;text-align:center;border-radius:50%;font-size:12px;font-weight:700;color:#fff; }
+.grade.a { background:#27ae60; } .grade.b { background:#2980b9; } .grade.c { background:#f39c12; } .grade.d { background:#e74c3c; }
+.summary { display:flex; gap:16px; margin-bottom:16px; }
+.summary-item { background:#fff; padding:12px 20px; border-radius:8px; flex:1; text-align:center; box-shadow:0 2px 4px rgba(0,0,0,.06); }
+.summary-item .num { font-size:24px; font-weight:700; } .summary-item .lbl { font-size:12px; color:#777; }
+</style></head><body>
+<div class="tag">RANCANGAN MOCKUP</div>
+<div class="header"><h1>Hasil Klasifikasi</h1><select><option>Semua Divisi</option></select></div>
+<div class="summary">
+<div class="summary-item"><div class="num" style="color:#27ae60">2</div><div class="lbl">Grade A</div></div>
+<div class="summary-item"><div class="num" style="color:#2980b9">18</div><div class="lbl">Grade B</div></div>
+<div class="summary-item"><div class="num" style="color:#f39c12">6</div><div class="lbl">Grade C</div></div>
+<div class="summary-item"><div class="num" style="color:#e74c3c">1</div><div class="lbl">Grade D</div></div>
+</div>
+<table><thead><tr><th>Nama</th><th>Divisi</th><th>Skor</th><th>Grade</th></tr></thead>
+<tbody>
+<tr><td>Tika</td><td>Cafe</td><td>100.00%</td><td><span class="grade a">A</span></td></tr>
+<tr><td>Syarief</td><td>Sports</td><td>100.00%</td><td><span class="grade a">A</span></td></tr>
+<tr><td>Selvi</td><td>GRO</td><td>98.00%</td><td><span class="grade b">B</span></td></tr>
+<tr><td>Rahmat</td><td>Sports</td><td>98.17%</td><td><span class="grade b">B</span></td></tr>
+<tr><td>Al Aksar</td><td>Housekeeping</td><td>95.50%</td><td><span class="grade b">B</span></td></tr>
+<tr><td>Ade</td><td>GRO</td><td>88.00%</td><td><span class="grade c">C</span></td></tr>
+<tr><td>Ibnu</td><td>SPV Sports</td><td>64.92%</td><td><span class="grade d">D</span></td></tr>
+</tbody></table>
+</body></html>

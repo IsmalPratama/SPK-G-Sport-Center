@@ -1,0 +1,10 @@
+const express = require('express');
+const router = express.Router();
+const pCtrl = require('../controllers/penilaianController');
+const auth = require('../middleware/auth');
+router.post('/input', auth, pCtrl.inputPenilaian);
+router.post('/kalkulasi', auth, pCtrl.calculateHasil);
+router.get('/hasil', auth, pCtrl.getHasilKlasifikasi);
+router.get('/raw', auth, pCtrl.getPenilaianRaw);
+router.get('/dashboard', auth, pCtrl.getDashboardStats);
+module.exports = router;

@@ -1,0 +1,11 @@
+graph TD
+    A[Mulai] --> B[Admin Input Penilaian]
+    B --> C[Ambil Bobot AHP dari Database]
+    C --> D[Loop Setiap Kriteria]
+    D --> E["Hitung: Skor = (Realisasi/Target) x Bobot"]
+    E --> F[Cap Skor Maksimal 100%]
+    F --> G[Total += Skor]
+    G --> H{Ada Kriteria Lain?}
+    H -->|Ya| D
+    H -->|Tidak| I[Tampilkan Total Skor]
+    I --> J[Selesai]

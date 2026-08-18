@@ -1,0 +1,30 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Dashboard</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI',sans-serif; }
+body { background:#e8ecf1; padding:20px; }
+.tag { background:#ff6b6b33; color:#c0392b; font-size:11px; padding:4px 10px; border-radius:4px; font-weight:600; display:inline-block; margin-bottom:12px; }
+.header { display:flex; justify-content:space-between; align-items:center; margin-bottom:24px; }
+.header h1 { font-size:22px; color:#1a1a2e; }
+.user { display:flex; align-items:center; gap:8px; font-size:13px; color:#555; }
+.grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-bottom:24px; }
+.stat { background:#fff; border-radius:12px; padding:20px; box-shadow:0 2px 8px rgba(0,0,0,.06); }
+.stat .num { font-size:28px; font-weight:700; color:#1a1a2e; }
+.stat .lbl { font-size:13px; color:#777; }
+.chart { background:#fff; border-radius:12px; padding:20px; box-shadow:0 2px 8px rgba(0,0,0,.06); }
+.chart .title { font-size:15px; font-weight:600; margin-bottom:12px; color:#1a1a2e; }
+.bars { display:flex; gap:12px; align-items:flex-end; height:120px; }
+.bar { flex:1; background:#1a1a2e22; border-radius:4px 4px 0 0; position:relative; text-align:center; font-size:11px; color:#555; padding-top:4px; }
+.bar.a { height:100%; background:#27ae6033; } .bar.b { height:85%; background:#2980b933; } .bar.c { height:60%; background:#f39c1233; } .bar.d { height:30%; background:#e74c3c33; }
+</style></head><body>
+<div class="tag">RANCANGAN MOCKUP</div>
+<div class="header"><h1>Dashboard</h1><div class="user">Admin ▼</div></div>
+<div class="grid">
+<div class="stat"><div class="num">27</div><div class="lbl">Karyawan</div></div>
+<div class="stat"><div class="num">11</div><div class="lbl">Divisi</div></div>
+<div class="stat"><div class="num">50+</div><div class="lbl">Kriteria</div></div>
+<div class="stat"><div class="num">87.5%</div><div class="lbl">Akurasi</div></div>
+</div>
+<div class="chart"><div class="title">Distribusi Grade</div><div class="bars">
+<div class="bar a">A<br>2</div><div class="bar b">B<br>18</div><div class="bar c">C<br>6</div><div class="bar d">D<br>1</div>
+</div></div>
+</body></html>

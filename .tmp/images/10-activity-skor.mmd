@@ -1,0 +1,24 @@
+graph TD
+    A[Mulai] --> B[Ambil Data Penilaian]
+    B --> C[Loop Setiap Kriteria]
+    C --> D["Hitung Skor = Realisasi / Target"]
+    D --> E{Nilai lebih 100 persen?}
+    E -->|Ya| F[Set ke 100%]
+    E -->|Tidak| G[Hitung Skor x Bobot]
+    F --> G
+    G --> H[Akumulasi Total Skor]
+    H --> I{Ada Kriteria Lain?}
+    I -->|Ya| C
+    I -->|Tidak| J[Tentukan Grade]
+    J --> K{Skor >= 100%?}
+    K -->|Ya| L[Grade A]
+    K -->|Tidak| M{Skor >= 90%?}
+    M -->|Ya| N[Grade B]
+    M -->|Tidak| O{Skor >= 80%?}
+    O -->|Ya| P[Grade C]
+    O -->|Tidak| Q[Grade D]
+    L --> R[Simpan Hasil]
+    N --> R
+    P --> R
+    Q --> R
+    R --> S[Selesai]

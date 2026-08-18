@@ -1,0 +1,10 @@
+const express = require('express');
+const router = express.Router();
+const kCtrl = require('../controllers/karyawanController');
+const auth = require('../middleware/auth');
+router.get('/', auth, kCtrl.getAllKaryawan);
+router.post('/', auth, kCtrl.createKaryawan);
+router.get('/divisi', auth, kCtrl.getDivisi);
+router.put('/:id', auth, kCtrl.updateKaryawan);
+router.delete('/:id', auth, kCtrl.deleteKaryawan);
+module.exports = router;

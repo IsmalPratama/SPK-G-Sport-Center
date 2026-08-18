@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wireframe - Penilaian</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #fff; font-family: 'Courier New', monospace; padding: 20px; }
+header { border: 2px solid #000; padding: 12px 20px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+header .logo-box { width: 35px; height: 35px; border: 2px solid #000; display: flex; align-items: center; justify-content: center; font-size: 7px; }
+header h1 { font-size: 13px; letter-spacing: 1px; }
+header .user-box { width: 80px; height: 28px; border: 2px solid #000; display: flex; align-items: center; justify-content: center; font-size: 8px; }
+.form-card { border: 2px solid #000; padding: 20px; margin-bottom: 20px; }
+.form-card .title { font-size: 11px; font-weight: bold; margin-bottom: 15px; letter-spacing: 1px; }
+.row { display: flex; gap: 15px; margin-bottom: 12px; }
+.row .field { flex: 1; }
+.row .field label { display: block; font-size: 9px; font-weight: bold; margin-bottom: 4px; }
+.row .field .input-box { border: 2px solid #000; height: 34px; width: 100%; }
+.criteria-list { border: 2px solid #000; }
+.criteria-list .item { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; border-bottom: 1px solid #ddd; font-size: 10px; }
+.criteria-list .item:last-child { border-bottom: none; }
+.criteria-list .item .val-box { width: 120px; height: 30px; border: 2px solid #000; }
+.total-bar { border: 2px solid #000; margin-top: 15px; padding: 12px 14px; display: flex; justify-content: space-between; align-items: center; background: #f9f9f9; }
+.total-bar .label { font-size: 11px; font-weight: bold; }
+.total-bar .score { font-size: 14px; font-weight: bold; border-left: 2px solid #000; padding-left: 14px; }
+.actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 15px; }
+.actions .btn-wire { border: 2px solid #000; padding: 10px 24px; font-size: 10px; font-family: inherit; font-weight: bold; background: #fff; cursor: pointer; }
+.actions .btn-wire.primary { background: #000; color: #fff; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo-box">G</div>
+  <h1>INPUT PENILAIAN</h1>
+  <div class="user-box">Admin</div>
+</header>
+<div class="form-card">
+  <div class="title">DATA KARYAWAN</div>
+  <div class="row">
+    <div class="field"><label>NAMA KARYAWAN</label><div class="input-box"></div></div>
+    <div class="field"><label>DIVISI</label><div class="input-box"></div></div>
+    <div class="field"><label>PERIODE</label><div class="input-box"></div></div>
+  </div>
+</div>
+<div class="form-card">
+  <div class="title">REALISASI KRITERIA</div>
+  <div class="criteria-list">
+    <div class="item"><span>1. Pendapatan Gym (Bobot: 50%)</span><div class="val-box"></div></div>
+    <div class="item"><span>2. Kedisiplinan (Bobot: 10%)</span><div class="val-box"></div></div>
+    <div class="item"><span>3. Standar Layanan (Bobot: 10%)</span><div class="val-box"></div></div>
+    <div class="item"><span>4. Kepatuhan SOP (Bobot: 10%)</span><div class="val-box"></div></div>
+    <div class="item"><span>5. Kualitas Kerja (Bobot: 10%)</span><div class="val-box"></div></div>
+    <div class="item"><span>6. Error (Bobot: 10%)</span><div class="val-box"></div></div>
+  </div>
+  <div class="total-bar">
+    <span class="label">TOTAL SKOR</span>
+    <span class="score">[ 95% ]</span>
+  </div>
+  <div class="actions">
+    <button class="btn-wire">RESET</button>
+    <button class="btn-wire primary">HITUNG</button>
+    <button class="btn-wire primary">SIMPAN</button>
+  </div>
+</div>
+</body>
+</html>

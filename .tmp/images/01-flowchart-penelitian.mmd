@@ -1,0 +1,11 @@
+graph TD
+    A[Mulai] --> B[Studi Literatur]
+    B --> C[Pengumpulan Data]
+    C --> D[Analisis Kebutuhan]
+    D --> E[Perancangan Sistem]
+    E --> F[Implementasi Sistem]
+    F --> G[Pengujian Sistem]
+    G --> H{Hasil Sesuai?}
+    H -->|Ya| I[Evaluasi Hasil]
+    H -->|Tidak| F
+    I --> J[Selesai]

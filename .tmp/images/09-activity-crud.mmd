@@ -1,0 +1,20 @@
+graph TD
+    A[Mulai] --> B[Tampilkan Daftar Karyawan]
+    B --> C{Pilih Aksi}
+    C -->|Tambah| D[Form Tambah]
+    C -->|Ubah| E[Form Ubah]
+    C -->|Hapus| F[Konfirmasi Hapus]
+    D --> G[Isi Data Karyawan]
+    G --> H{Data Valid?}
+    H -->|Ya| I[Simpan ke Database]
+    H -->|Tidak| D
+    E --> J[Ubah Data]
+    J --> K{Data Valid?}
+    K -->|Ya| L[Update Database]
+    K -->|Tidak| J
+    F --> M{Hapus?}
+    M -->|Ya| N[Hapus dari Database]
+    M -->|Tidak| B
+    I --> B
+    L --> B
+    N --> B

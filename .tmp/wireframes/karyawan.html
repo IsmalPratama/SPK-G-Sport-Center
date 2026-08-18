@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wireframe - Data Karyawan</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #fff; font-family: 'Courier New', monospace; padding: 20px; }
+header { border: 2px solid #000; padding: 12px 20px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+header .logo-box { width: 35px; height: 35px; border: 2px solid #000; display: flex; align-items: center; justify-content: center; font-size: 7px; }
+header h1 { font-size: 13px; letter-spacing: 1px; }
+header .user-box { width: 80px; height: 28px; border: 2px solid #000; display: flex; align-items: center; justify-content: center; font-size: 8px; }
+.toolbar { display: flex; gap: 10px; margin-bottom: 15px; align-items: center; }
+.toolbar .btn-wire { border: 2px solid #000; padding: 8px 18px; font-size: 10px; font-family: inherit; font-weight: bold; background: #fff; cursor: pointer; }
+.toolbar .search { border: 2px solid #000; height: 32px; flex: 1; max-width: 250px; }
+.table-wire { border: 2px solid #000; }
+.table-wire .th { border-bottom: 2px solid #000; padding: 8px 12px; display: flex; gap: 10px; font-size: 9px; font-weight: bold; background: #f5f5f5; }
+.table-wire .tr { padding: 8px 12px; display: flex; gap: 10px; font-size: 9px; border-bottom: 1px solid #ddd; align-items: center; }
+.table-wire .tr:last-child { border-bottom: none; }
+.col-1 { width: 5%; } .col-2 { width: 18%; } .col-3 { width: 15%; } .col-4 { width: 15%; } .col-5 { width: 12%; } .col-6 { width: 20%; }
+.col-7 { width: 15%; }
+.col-7 .action { display: inline-block; width: 22px; height: 22px; border: 2px solid #000; text-align: center; line-height: 18px; font-size: 8px; margin-right: 4px; }
+.pagination { display: flex; justify-content: center; gap: 5px; margin-top: 15px; }
+.pagination .page { border: 2px solid #000; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; font-size: 9px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo-box">G</div>
+  <h1>DATA KARYAWAN</h1>
+  <div class="user-box">Admin</div>
+</header>
+<div class="toolbar">
+  <button class="btn-wire">+ TAMBAH</button>
+  <div class="search"></div>
+</div>
+<div class="table-wire">
+  <div class="th">
+    <span class="col-1">#</span>
+    <span class="col-2">NAMA</span>
+    <span class="col-3">NIK</span>
+    <span class="col-4">DIVISI</span>
+    <span class="col-5">JABATAN</span>
+    <span class="col-6">NO. HP</span>
+    <span class="col-7">AKSI</span>
+  </div>
+  <div class="tr"><span class="col-1">1</span><span class="col-2">Ahmad Fauzi</span><span class="col-3">GRO001</span><span class="col-4">GRO</span><span class="col-5">Staff</span><span class="col-6">0812xxxx</span><span class="col-7"><span class="action">E</span><span class="action">H</span></span></div>
+  <div class="tr"><span class="col-1">2</span><span class="col-2">Siti Rahma</span><span class="col-3">CAF002</span><span class="col-4">Cafe</span><span class="col-5">Kasir</span><span class="col-6">0813xxxx</span><span class="col-7"><span class="action">E</span><span class="action">H</span></span></div>
+  <div class="tr"><span class="col-1">3</span><span class="col-2">Budi Santoso</span><span class="col-3">SPO003</span><span class="col-4">Sports</span><span class="col-5">Koord</span><span class="col-6">0814xxxx</span><span class="col-7"><span class="action">E</span><span class="action">H</span></span></div>
+  <div class="tr"><span class="col-1">4</span><span class="col-2">Dewi Lestari</span><span class="col-3">HOU004</span><span class="col-4">Housekeep</span><span class="col-5">Staff</span><span class="col-6">0815xxxx</span><span class="col-7"><span class="action">E</span><span class="action">H</span></span></div>
+  <div class="tr"><span class="col-1">5</span><span class="col-2">Rudi Hermawan</span><span class="col-3">SEC005</span><span class="col-4">Security</span><span class="col-5">Staff</span><span class="col-6">0816xxxx</span><span class="col-7"><span class="action">E</span><span class="action">H</span></span></div>
+</div>
+<div class="pagination">
+  <div class="page">&lt;</div>
+  <div class="page" style="background:#000;color:#fff;">1</div>
+  <div class="page">2</div>
+  <div class="page">3</div>
+  <div class="page">&gt;</div>
+</div>
+</body>
+</html>

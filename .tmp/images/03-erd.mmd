@@ -1,0 +1,60 @@
+erDiagram
+    divisi ||--o{ karyawan : "memiliki"
+    divisi ||--o{ kriteria : "memiliki"
+    karyawan ||--o{ penilaian : "mendapat"
+    kriteria ||--o{ penilaian : "dinilai"
+    karyawan ||--o{ hasil_klasifikasi : "memiliki"
+
+    users {
+        int id PK
+        varchar nama
+        varchar email UK
+        varchar password
+        datetime created_at
+    }
+
+    divisi {
+        int id PK
+        varchar nama_divisi
+        datetime created_at
+    }
+
+    karyawan {
+        int id PK
+        varchar nama
+        int divisi_id FK
+        varchar jabatan
+        bool aktif
+        datetime created_at
+    }
+
+    kriteria {
+        int id PK
+        int divisi_id FK
+        varchar nama
+        decimal target
+        decimal bobot
+        bool is_locked
+        datetime created_at
+    }
+
+    penilaian {
+        int id PK
+        int karyawan_id FK
+        int kriteria_id FK
+        decimal realisasi
+        int periode_bulan
+        int periode_tahun
+        datetime created_at
+    }
+
+    hasil_klasifikasi {
+        int id PK
+        int karyawan_id FK
+        int periode_bulan
+        int periode_tahun
+        decimal skor_total
+        char kategori
+        bool is_best
+        datetime created_at
+    }

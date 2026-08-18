@@ -1,0 +1,22 @@
+graph TB
+    subgraph Client["Presentation Layer (Vue.js)"]
+        A1[Halaman Login]
+        A2[Halaman Dashboard]
+        A3[Halaman Data Karyawan]
+        A4[Halaman Data Kriteria]
+        A5[Halaman Input Penilaian]
+        A6[Halaman Hasil Klasifikasi]
+    end
+    subgraph Server["Application Layer (Node.js / Express.js)"]
+        B1[REST API Endpoints]
+        B2[Logika AHP]
+        B3[Logika Decision Tree]
+        B4[Autentikasi JWT]
+    end
+    subgraph DB["Data Layer (MySQL)"]
+        C1[(Database SPK)]
+    end
+    Client -->|HTTP Request JSON| Server
+    Server -->|SQL Query| DB
+    DB -->|Result Set| Server
+    Server -->|HTTP Response JSON| Client

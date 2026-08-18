@@ -1,0 +1,31 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Input Penilaian</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI',sans-serif; }
+body { background:#e8ecf1; padding:20px; }
+.tag { background:#ff6b6b33; color:#c0392b; font-size:11px; padding:4px 10px; border-radius:4px; font-weight:600; display:inline-block; margin-bottom:12px; }
+.header h1 { font-size:22px; color:#1a1a2e; margin-bottom:16px; }
+.row { display:flex; gap:12px; margin-bottom:16px; }
+.row label { font-size:13px; color:#555; display:block; margin-bottom:4px; }
+.row select, .row input { padding:8px 12px; border:1px solid #ddd; border-radius:8px; font-size:13px; flex:1; }
+table { width:100%; background:#fff; border-radius:12px; border-collapse:collapse; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,.06); }
+th { background:#f5f6fa; padding:10px 12px; text-align:left; font-size:12px; color:#555; }
+td { padding:8px 12px; border-top:1px solid #eee; font-size:13px; }
+td input { width:80px; padding:6px 8px; border:1px solid #ddd; border-radius:6px; font-size:13px; }
+.skor { font-weight:600; color:#1a1a2e; }
+.btn { background:#1a1a2e; color:#fff; padding:10px 24px; border-radius:8px; font-size:14px; border:none; margin-top:16px; }
+</style></head><body>
+<div class="tag">RANCANGAN MOCKUP</div>
+<div class="header"><h1>Input Penilaian</h1></div>
+<div class="row"><div><label>Karyawan</label><select><option>Tika</option></select></div><div><label>Periode</label><select><option>Januari 2026</option></select></div></div>
+<table><thead><tr><th>Kriteria</th><th>Bobot</th><th>Target</th><th>Realisasi</th><th>Skor</th></tr></thead>
+<tbody>
+<tr><td>Pendapatan Cafe</td><td>50%</td><td>15.000.000</td><td><input value="15.000.000"></td><td class="skor">50.00</td></tr>
+<tr><td>Kedisiplinan</td><td>10%</td><td>100%</td><td><input value="100"></td><td class="skor">10.00</td></tr>
+<tr><td>Standar Layanan</td><td>10%</td><td>100%</td><td><input value="95"></td><td class="skor">9.50</td></tr>
+<tr><td>Kepatuhan SOP</td><td>10%</td><td>100%</td><td><input value="100"></td><td class="skor">10.00</td></tr>
+<tr><td>Kualitas Kerja</td><td>10%</td><td>100%</td><td><input value="95"></td><td class="skor">9.50</td></tr>
+<tr><td>Eror</td><td>10%</td><td>0%</td><td><input value="0"></td><td class="skor">10.00</td></tr>
+</tbody></table>
+<div style="text-align:right;margin-top:12px;font-size:15px;font-weight:700;color:#1a1a2e;">Total Skor: 99.00 (Grade: B)</div>
+<button class="btn">Simpan Penilaian</button>
+</body></html>

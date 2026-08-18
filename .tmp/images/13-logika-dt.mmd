@@ -1,0 +1,13 @@
+graph TD
+    A[Total Skor dari AHP] --> B{Skor >= 100}
+    B -->|Ya| C[Grade = A]
+    B -->|Tidak| D{Skor >= 90}
+    D -->|Ya| E[Grade = B]
+    D -->|Tidak| F{Skor >= 80}
+    F -->|Ya| G[Grade = C]
+    F -->|Tidak| H[Grade = D]
+    C --> I[Simpan Grade ke Database]
+    E --> I
+    G --> I
+    H --> I
+    I --> J[Tampilkan Hasil]

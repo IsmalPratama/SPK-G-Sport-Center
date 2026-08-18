@@ -1,0 +1,10 @@
+graph TD
+    A[Mulai] --> B[Tampilkan Halaman Login]
+    B --> C[Input Username & Password]
+    C --> D[Kirim ke Server]
+    D --> E{Valid?}
+    E -->|Ya| F[Generate JWT Token]
+    F --> G[Redirect ke Dashboard]
+    E -->|Tidak| H[Tampilkan Error]
+    H --> C
+    G --> I[Selesai]

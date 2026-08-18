@@ -1,0 +1,8 @@
+graph TD
+    A[Total Skor Karyawan] --> B{Skor >= 100%?}
+    B -->|Ya| C[Grade A - Sangat Baik]
+    B -->|Tidak| D{Skor >= 90%?}
+    D -->|Ya| E[Grade B - Baik]
+    D -->|Tidak| F{Skor >= 80%?}
+    F -->|Ya| G[Grade C - Cukup]
+    F -->|Tidak| H[Grade D - Perlu Perbaikan]
